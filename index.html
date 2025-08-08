@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Discussion Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Discussion Portal</h1>
+  </header>
+
+  <main class="container">
+    <aside class="left-pane">
+      <div class="left-controls">
+        <button id="newQuestionBtn" class="btn primary">New Question form</button>
+        <input id="searchInput" type="search" placeholder="search questions..." />
+      </div>
+      <div id="questionsList" class="questions-list">
+        
+      </div>
+    </aside>
+
+    <section class="right-pane">
+      <div id="contentArea">
+        
+      </div>
+
+      <div class="project-url">
+        <label for="projectUrl">Project URL (submit here):</label>
+        <div class="project-url-row">
+          <input id="projectUrl" type="url" placeholder="https://your-project-link.example" />
+          <button id="saveProjectUrl" class="btn">Save</button>
+        </div>
+        <small id="projectUrlMsg" class="muted"></small>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
